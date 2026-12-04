@@ -1,0 +1,69 @@
+{
+  "yunjing_report.pdf": {
+    "chart_type": "折线图",
+    "unit": "GWh",
+    "categories": [
+      "2021A",
+      "2022A",
+      "2023A",
+      "2024A",
+      "2025E"
+    ],
+    "series": {
+      "动力电池出货量": {
+        "2021A": 48,
+        "2022A": 82,
+        "2023A": 110,
+        "2024A": 135,
+        "2025E": 168
+      },
+      "储能电池出货量": {
+        "2021A": 9,
+        "2022A": 22,
+        "2023A": 41,
+        "2024A": 76,
+        "2025E": 118
+      }
+    },
+    "company": "云景新能源",
+    "chart_png": "data/reports/charts/yunjing_shipment_line.png",
+    "pdf": "data/reports/yunjing_report.pdf"
+  },
+  "lanhai_report.pdf": {
+    "chart_type": "饼图",
+    "unit": "占总营收%",
+    "total_revenue_2024_yi": 86.0,
+    "series": {
+      "2024营收结构": {
+        "创新药": 52,
+        "仿制药": 28,
+        "CXO服务": 14,
+        "其他": 6
+      }
+    },
+    "company": "澜海生物",
+    "chart_png": "data/reports/charts/lanhai_revenue_pie.png",
+    "pdf": "data/reports/lanhai_report.pdf"
+  },
+  "xinghe_report.pdf": {
+    "chart_type": "柱状图",
+    "unit": "亿元",
+    "series": {
+      "季度营收": {
+        "2024Q1": 18.2,
+        "2024Q2": 21.5,
+        "2024Q3": 25.9,
+        "2024Q4": 31.4
+      },
+      "同比增速": {
+        "2024Q1": "+12.0%",
+        "2024Q2": "+18.5%",
+        "2024Q3": "+24.3%",
+        "2024Q4": "+33.1%"
+      }
+    },
+    "company": "星河云",
+    "chart_png": "data/reports/charts/xinghe_quarter_bar.png",
+    "pdf": "data/reports/xinghe_report.pdf"
+  }
+}

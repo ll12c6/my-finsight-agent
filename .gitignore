@@ -1,0 +1,11 @@
+.env
+.env.*
+!.env.example
+__pycache__/
+*.pyc
+.chroma/
+.vscode/
+data/real/pages/
+data/real/results_after_fix.json
+data/extracted/
+data/eval_run2.log

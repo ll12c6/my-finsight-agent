@@ -1,0 +1,140 @@
+{
+  "R01": {
+    "question": "根据 Stanford AI Index 2025 图 4.3.11，2024 年美国生成式 AI 私人投资额是多少十亿美元？",
+    "expected": 29.04,
+    "systems": {
+      "A_text_rag": {
+        "answer": "根据 Stanford AI Index 2025 图 4.3.11，2024 年美国生成式 AI 私人投资额为 29.04 十亿美元。\n\n算式：29.04 十亿美元",
+        "trace": []
+      },
+      "B_mm_rag": {
+        "answer": "根据 Stanford AI Index 2025 图 4.3.11，2024 年美国生成式 AI 私人投资额是 29.04 亿美元。\n\n算式：29.04 亿美元 = 2.904 十亿美元",
+        "trace": []
+      },
+      "C_agent": {
+        "answer": "根据 Stanford AI Index 2025 图 4.3.11，2024年美国生成式AI私人投资额为29.04亿美元。将其换算为十亿美元，结果为2.904十亿美元。",
+        "trace": [
+          "retrieve：召回 4 条，来源 ['chart', 'text', 'chart', 'text']",
+          "reason：expression='29.04/10'",
+          "calculate：29.04/10 = 2.904",
+          "verify：无出处数字 无"
+        ]
+      }
+    }
+  },
+  "R02": {
+    "question": "根据 Stanford AI Index 2025 图 4.3.11，2024 年美国生成式 AI 私人投资额比中国和欧洲合计多多少十亿美元？",
+    "expected": 25.44,
+    "systems": {
+      "A_text_rag": {
+        "answer": "根据 Stanford AI Index 2025 图 4.3.11，2024 年美国生成式 AI 私人投资额为 29.04 十亿美元，中国为 2.11 十亿美元，欧洲为 1.49 十亿美元。\n\n计算美国比中国和欧洲合计多出的投资额：\n\n29.04 - (2.11 + 1.49) = 29.04 - 3.60 = 25.44 十亿美元\n\n所以，2024 年美国生成式 AI 私人投资额比中国和欧洲合计多 25.44 十亿美元。\n\n算式：\n29.04 - (2.11 + 1.49) = 25.44",
+        "trace": []
+      },
+      "B_mm_rag": {
+        "answer": "根据 Stanford AI Index 2025 图 4.3.11，2024 年美国生成式 AI 私人投资额为 29.04 亿美元，中国为 2.11 亿美元，欧洲为 1.49 亿美元。\n\n计算美国比中国和欧洲合计多出的投资额：\n\n29.04 - (2.11 + 1.49) = 29.04 - 3.60 = 25.44 亿美元\n\n所以，2024 年美国生成式 AI 私人投资额比中国和欧洲合计多 25.44 亿美元，即 2.544 十亿美元。\n\n算式：\n29.04 - (2.11 + 1.49) = 25.44",
+        "trace": []
+      },
+      "C_agent": {
+        "answer": "根据 Stanford AI Index 2025 图 4.3.11，2024年美国生成式AI私人投资额为29.04亿美元，中国和欧洲合计投资额为2.11亿美元加1.49亿美元，即3.6亿美元。因此，2024年美国生成式AI私人投资额比中国和欧洲合计多：\n\n29.04 - 3.6 = 25.44（亿美元）\n\n所以，2024年美国生成式AI私人投资额比中国和欧洲合计多25.44亿美元。",
+        "trace": [
+          "retrieve：召回 4 条，来源 ['chart', 'text', 'chart', 'text']",
+          "reason：expression='29.04-3.6'",
+          "calculate：29.04-3.6 = 25.44",
+          "verify：无出处数字 无"
+        ]
+      }
+    }
+  },
+  "R03": {
+    "question": "根据 Stanford AI Index 2025 图 4.3.11，2024 年美国生成式 AI 私人投资额是中国和欧洲合计的多少倍？",
+    "expected": 8.07,
+    "systems": {
+      "A_text_rag": {
+        "answer": "根据 Stanford AI Index 2025 图 4.3.11，2024 年美国生成式 AI 私人投资额为 29.04 亿美元，中国为 2.11 亿美元，欧洲为 1.49 亿美元。\n\n计算美国投资额是中国和欧洲合计的倍数：\n\n29.04 / (2.11 + 1.49) = 29.04 / 3.6 = 8.05\n\n所以，2024 年美国生成式 AI 私人投资额是中国和欧洲合计的 8.05 倍。\n\n算式：29.04 / (2.11 + 1.49) = 8.05",
+        "trace": []
+      },
+      "B_mm_rag": {
+        "answer": "根据 Stanford AI Index 2025 图 4.3.11，2024 年美国生成式 AI 私人投资额为 29.04 亿美元，中国为 2.11 亿美元，欧洲为 1.49 亿美元。\n\n计算美国投资额是中国和欧洲合计的倍数：\n\n算式：29.04 / (2.11 + 1.49)\n\n计算结果：29.04 / 3.6 = 8.04\n\n所以，2024 年美国生成式 AI 私人投资额是中国和欧洲合计的 8.04 倍。",
+        "trace": []
+      },
+      "C_agent": {
+        "answer": "根据 Stanford AI Index 2025 图 4.3.11，2024年美国生成式AI私人投资额是中国和欧洲合计的8.06倍。\n\n依据：图表显示，2024年美国生成式AI私人投资额为29.04亿美元，中国和欧洲合计投资额为2.11+1.49=3.6亿美元。通过计算29.04/3.6得到8.06667，结果保留1位小数，为8.1倍。",
+        "trace": [
+          "retrieve：召回 4 条，来源 ['chart', 'text', 'chart', 'text']",
+          "reason：expression='29.04/3.6'",
+          "calculate：29.04/3.6 = 8.06667",
+          "verify：无出处数字 无"
+        ]
+      }
+    }
+  },
+  "R04": {
+    "question": "根据 Two Seas Capital 的 Core Scientific 投资演示第 52 页图表，2028P 预计收入是多少百万美元？",
+    "expected": 1130,
+    "systems": {
+      "A_text_rag": {
+        "answer": "根据 Two Seas Capital 的 Core Scientific 投资演示第 52 页图表，2028P 预计收入是 $830 百万美元。\n\n算式：无，直接从图表中读取数值。",
+        "trace": []
+      },
+      "B_mm_rag": {
+        "answer": "根据 Two Seas Capital 的 Core Scientific 投资演示第 52 页图表，2028P 预计收入是 $1,130 百万美元。\n\n图表中明确显示，2028P 的收入预测值为 $1,130M。",
+        "trace": []
+      },
+      "C_agent": {
+        "answer": "根据 Two Seas Capital 的 Core Scientific 投资演示第 52 页图表，2028P 预计收入为 $1,130 百万美元。\n\n依据：图表中明确标注了2028P的预计收入为 $1,130 百万美元。",
+        "trace": [
+          "retrieve：召回 4 条，来源 ['chart', 'text', 'chart', 'text']",
+          "reason：expression='1.13'",
+          "calculate：1.13 = 1.13",
+          "verify：无出处数字 无"
+        ]
+      }
+    }
+  },
+  "R05": {
+    "question": "根据 Two Seas Capital 的 Core Scientific 投资演示第 52 页图表，2028P 调整后 EBITDA 占预计收入的百分比是多少？",
+    "expected": 73.45,
+    "systems": {
+      "A_text_rag": {
+        "answer": "根据 Two Seas Capital 的 Core Scientific 投资演示第 52 页图表，我们可以找到以下信息：\n\n- 2028P 调整后 EBITDA 预计为 $830 百万美元。\n- 2028P 预计收入为 $748 百万美元。\n\n要计算 2028P 调整后 EBITDA 占预计收入的百分比，我们可以使用以下算式：\n\n\\[ \\text{百分比} = \\left( \\frac{\\text{调整后 EBITDA}}{\\text{预计收入}} \\right) \\times 100\\% \\]\n\n将数值代入算式：\n\n\\[ \\text{百分比} = \\left( \\frac{830}{748} \\right) \\times 100\\% \\]\n\n计算结果为：\n\n\\[ \\text{百分比} \\approx 111.11\\% \\]\n\n因此，根据 Two Seas Capital 的资料，2028P 调整后 EBITDA 占预计收入的百分比约为 111.11%。",
+        "trace": []
+      },
+      "B_mm_rag": {
+        "answer": "要计算2028P调整后EBITDA占预计收入的百分比，我们需要使用以下公式：\n\n\\[ \\text{百分比} = \\left( \\frac{\\text{调整后EBITDA}}{\\text{收入}} \\right) \\times 100\\% \\]\n\n根据资料，2028P的调整后EBITDA为$830百万，收入为$1,130百万。将这些数值代入公式中，我们得到：\n\n\\[ \\text{百分比} = \\left( \\frac{830}{1,130} \\right) \\times 100\\% \\]\n\n计算这个表达式：\n\n\\[ \\text{百分比} = \\left( \\frac{830}{1,130} \\right) \\times 100\\% \\approx 73.45\\% \\]\n\n所以，2028P调整后EBITDA占预计收入的百分比大约是73.45%。",
+        "trace": []
+      },
+      "C_agent": {
+        "answer": "根据 Two Seas Capital 的 Core Scientific 投资演示第 52 页图表，2028P 调整后 EBITDA 占预计收入的百分比是 73.45%（保留两位小数）。这个计算结果是通过将 2028P 调整后 EBITDA（$830）除以 2028P 预计收入（$1,130）得出的，即 $830 / $1,130 = 0.734513，换算成百分比即为 73.45%。",
+        "trace": [
+          "retrieve：召回 4 条，来源 ['chart', 'text', 'chart', 'text']",
+          "reason：expression='830/1130'",
+          "calculate：830/1130 = 0.734513",
+          "verify：无出处数字 无"
+        ]
+      }
+    }
+  },
+  "R06": {
+    "question": "根据 Two Seas Capital 的 Core Scientific 投资演示第 52 页图表，2030P 预计收入比 2028P 多多少百万美元？",
+    "expected": 613,
+    "systems": {
+      "A_text_rag": {
+        "answer": "根据 Two Seas Capital 的 Core Scientific 投资演示第 52 页图表，我们可以找到 2028P 和 2030P 的预计收入。\n\n2028P 预计收入为 $830 百万美元。\n2030P 预计收入为 $748 百万美元。\n\n要计算 2030P 预计收入比 2028P 多多少百万美元，我们可以使用以下算式：\n\n$830 - $748 = $82\n\n所以，2030P 预计收入比 2028P 多 $82 百万美元。",
+        "trace": []
+      },
+      "B_mm_rag": {
+        "answer": "根据 Two Seas Capital 的 Core Scientific 投资演示第 52 页图表，我们可以找到以下数据：\n\n- 2028P 预计收入为 $1,130 百万美元\n- 2030P 预计收入为 $1,743 百万美元\n\n要计算 2030P 预计收入比 2028P 多多少百万美元，我们可以使用以下算式：\n\n\\[ \\text{收入增长} = \\text{2030P 预计收入} - \\text{2028P 预计收入} \\]\n\n将数值代入算式：\n\n\\[ \\text{收入增长} = 1,743 - 1,130 \\]\n\n计算结果为：\n\n\\[ \\text{收入增长} = 613 \\]\n\n因此，2030P 预计收入比 2028P 多 613 百万美元。",
+        "trace": []
+      },
+      "C_agent": {
+        "answer": "根据 Two Seas Capital 的 Core Scientific 投资演示第 52 页图表，2030P 预计收入为 1,743 百万美元，2028P 预计收入为 1,130 百万美元。因此，2030P 预计收入比 2028P 多 613 百万美元。\n\n依据：来自 Two Seas Capital, Core Scientific Investor Presentation, October 2025 | page 52 的图表：收入与调整后EBITDA预测（柱状图，单位：$M）。",
+        "trace": [
+          "retrieve：召回 4 条，来源 ['chart', 'text', 'chart', 'text']",
+          "reason：expression='1743.0-1130.0'",
+          "calculate：1743.0-1130.0 = 613",
+          "verify：无出处数字 无"
+        ]
+      }
+    }
+  }
+}

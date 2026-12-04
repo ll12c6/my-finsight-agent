@@ -1,0 +1,18 @@
+{
+  "reviewed_on": "2026-12-04",
+  "results_file": "results_final.json",
+  "method": "Manual review of the final answer and supporting evidence against the labeled chart, including units and arithmetic. This is a development retest after prompt, chart splitting, and percent-verifier fixes, not an independent held-out benchmark.",
+  "score": "4/6",
+  "verdicts": {
+    "R01": [false, "把图上的 29.04 十亿美元误写为 29.04 亿美元，再错误除以 10；最终为 2.904 十亿美元"],
+    "R02": [true, "29.04 - (2.11 + 1.49) = 25.44 十亿美元；单位及依据正确"],
+    "R03": [false, "最终 8.07 倍数值正确，但依据把所有十亿美元误写为亿美元，溯源不合格"],
+    "R04": [true, "2028P 收入 1130 百万美元"],
+    "R05": [true, "2028P EBITDA/收入 = 830/1130 = 73.45%"],
+    "R06": [true, "2030P 与 2028P 收入差额 = 1743-1130 = 613 百万美元"]
+  },
+  "observations": [
+    "Visual extraction of Stanford's unlabeled line points still invents approximate numbers despite the exact-label prompt; the evaluated 2024 endpoints are explicitly labeled and were manually checked.",
+    "The numeric provenance check can pass a wrong currency scale because it compares numbers, not semantic units."
+  ]
+}

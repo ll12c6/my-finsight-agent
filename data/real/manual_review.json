@@ -1,0 +1,14 @@
+{
+  "reviewed_on": "2026-12-04",
+  "results_file": "results.json",
+  "method": "Read the final answer, including its unit, arithmetic, and consistency; compare against the labeled chart. An expected number merely appearing in intermediate work does not count. No percentage tolerance is applied to a different unit or a contradictory final answer.",
+  "scores": {"A_text_rag": "2/6", "B_mm_rag": "3/6", "C_agent": "3/6"},
+  "verdicts": {
+    "R01": {"A_text_rag": [true, "29.04 十亿美元"], "B_mm_rag": [false, "把十亿美元误作亿美元并错误换算"], "C_agent": [false, "把十亿美元误作亿美元并错误换算"]},
+    "R02": {"A_text_rag": [true, "25.44 十亿美元"], "B_mm_rag": [false, "最终回答 2.544 十亿美元，单位换算错 10 倍"], "C_agent": [false, "回答 25.44 亿美元，单位错 10 倍"]},
+    "R03": {"A_text_rag": [false, "8.05 倍，正确四舍五入为 8.07 倍"], "B_mm_rag": [false, "8.04 倍，算术错误"], "C_agent": [false, "同时回答 8.06 倍、8.1 倍，与自身算式 8.06667 不一致"]},
+    "R04": {"A_text_rag": [false, "把 EBITDA 830 当成收入"], "B_mm_rag": [true, "收入 1130 百万美元"], "C_agent": [true, "收入 1130 百万美元"]},
+    "R05": {"A_text_rag": [false, "把 2027P 收入 748 当成 2028P"], "B_mm_rag": [true, "830/1130=73.45%"], "C_agent": [true, "830/1130=73.45%"]},
+    "R06": {"A_text_rag": [false, "错取年份与指标，得出 82"], "B_mm_rag": [true, "1743-1130=613 百万美元"], "C_agent": [true, "1743-1130=613 百万美元"]}
+  }
+}

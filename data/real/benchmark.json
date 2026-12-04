@@ -1,0 +1,45 @@
+{
+  "sources": [
+    {
+      "file": "ai_index_2025.pdf",
+      "title": "Stanford HAI, Artificial Intelligence Index Report 2025",
+      "url": "https://hai.stanford.edu/assets/files/hai_ai_index_report_2025.pdf",
+      "sha256": "eef7a13bf536a20dc29a95943c3202942fa00ed5d1030c06eabce9c31e9da07a",
+      "page": 256,
+      "chart": "Figure 4.3.11: Global private investment in generative AI by geographic area, 2019–24",
+      "crop": [55, 180, 565, 510],
+      "observations": {
+        "2024 US (USD billions)": 29.04,
+        "2024 China (USD billions)": 2.11,
+        "2024 Europe (USD billions)": 1.49
+      }
+    },
+    {
+      "file": "two_seas_core_scientific_2025.pdf",
+      "title": "Two Seas Capital, Core Scientific Investor Presentation, October 2025",
+      "url": "https://www.sec.gov/Archives/edgar/data/1839341/000090266425004391/p25-2173dfan14a.pdf",
+      "sha256": "b7115ce9ad4eeb37f442089ee7a8bc82e2b39001a3aa48b8faf32c8d55fe8332",
+      "page": 52,
+      "chart": "Core Scientific revenue and adjusted EBITDA projections",
+      "crops": [
+        {"name": "revenue", "rect": [398, 115, 910, 291]},
+        {"name": "adjusted_ebitda", "rect": [398, 291, 910, 475]}
+      ],
+      "observations": {
+        "2026P revenue (USD millions)": 550,
+        "2028P revenue (USD millions)": 1130,
+        "2028P adjusted EBITDA (USD millions)": 830,
+        "2030P revenue (USD millions)": 1743,
+        "2030P adjusted EBITDA (USD millions)": 1382
+      }
+    }
+  ],
+  "questions": [
+    {"id": "R01", "source": "ai_index_2025.pdf", "kind": "read", "question": "根据 Stanford AI Index 2025 图 4.3.11，2024 年美国生成式 AI 私人投资额是多少十亿美元？", "expected": 29.04, "unit": "USD billions", "evidence": "PDF 第 256 页，图 4.3.11 曲线末端标注：29.04, United States"},
+    {"id": "R02", "source": "ai_index_2025.pdf", "kind": "calc", "question": "根据 Stanford AI Index 2025 图 4.3.11，2024 年美国生成式 AI 私人投资额比中国和欧洲合计多多少十亿美元？", "expected": 25.44, "unit": "USD billions", "formula": "29.04 - (2.11 + 1.49)", "evidence": "PDF 第 256 页，图 4.3.11 曲线末端标注：美国 29.04、中国 2.11、欧洲 1.49"},
+    {"id": "R03", "source": "ai_index_2025.pdf", "kind": "calc", "question": "根据 Stanford AI Index 2025 图 4.3.11，2024 年美国生成式 AI 私人投资额是中国和欧洲合计的多少倍？", "expected": 8.07, "unit": "times", "formula": "29.04 / (2.11 + 1.49)", "evidence": "PDF 第 256 页，图 4.3.11 曲线末端标注：美国 29.04、中国 2.11、欧洲 1.49"},
+    {"id": "R04", "source": "two_seas_core_scientific_2025.pdf", "kind": "read", "question": "根据 Two Seas Capital 的 Core Scientific 投资演示第 52 页图表，2028P 预计收入是多少百万美元？", "expected": 1130, "unit": "USD millions", "evidence": "PDF 第 52 页，Revenue ($M) 的 2028P 柱标注 $1,130"},
+    {"id": "R05", "source": "two_seas_core_scientific_2025.pdf", "kind": "calc", "question": "根据 Two Seas Capital 的 Core Scientific 投资演示第 52 页图表，2028P 调整后 EBITDA 占预计收入的百分比是多少？", "expected": 73.45, "unit": "percent", "formula": "830 / 1130 * 100", "evidence": "PDF 第 52 页，2028P Revenue ($M) 为 $1,130，Adjusted EBITDA ($M) 为 $830"},
+    {"id": "R06", "source": "two_seas_core_scientific_2025.pdf", "kind": "calc", "question": "根据 Two Seas Capital 的 Core Scientific 投资演示第 52 页图表，2030P 预计收入比 2028P 多多少百万美元？", "expected": 613, "unit": "USD millions", "formula": "1743 - 1130", "evidence": "PDF 第 52 页，Revenue ($M) 的 2030P 为 $1,743，2028P 为 $1,130"}
+  ]
+}

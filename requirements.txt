@@ -1,0 +1,8 @@
+streamlit
+chromadb
+langgraph
+pydantic
+pymupdf
+pillow
+requests
+websocket-client
